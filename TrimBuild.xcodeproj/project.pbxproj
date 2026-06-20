@@ -7,18 +7,58 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		3A3826312FE6D2AA00AB274E /* TrimBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3826302FE6D2AA00AB274E /* TrimBuildApp.swift */; };
-		3A3826332FE6D2AA00AB274E /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3A3826322FE6D2AA00AB274E /* ContentView.swift */; };
+		FB0000000000000000000000 /* TrimBuildApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000000 /* TrimBuildApp.swift */; };
+		FB0000000000000000000001 /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000001 /* RootView.swift */; };
+		FB0000000000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000002 /* Theme.swift */; };
+		FB0000000000000000000003 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000003 /* Models.swift */; };
+		FB0000000000000000000004 /* TrimEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000004 /* TrimEngine.swift */; };
+		FB0000000000000000000005 /* AppDataStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000005 /* AppDataStore.swift */; };
+		FB0000000000000000000006 /* NotificationManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000006 /* NotificationManager.swift */; };
+		FB0000000000000000000007 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000007 /* Components.swift */; };
+		FB0000000000000000000008 /* Shapes.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000008 /* Shapes.swift */; };
+		FB0000000000000000000009 /* ImagePicker.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000009 /* ImagePicker.swift */; };
+		FB0000000000000000000010 /* SignaturePad.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000010 /* SignaturePad.swift */; };
+		FB0000000000000000000011 /* PDFExporter.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000011 /* PDFExporter.swift */; };
+		FB0000000000000000000012 /* LaunchView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000012 /* LaunchView.swift */; };
+		FB0000000000000000000013 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000013 /* OnboardingView.swift */; };
+		FB0000000000000000000014 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000014 /* MainTabView.swift */; };
+		FB0000000000000000000015 /* RoomsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000015 /* RoomsView.swift */; };
+		FB0000000000000000000016 /* ProfilesView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000016 /* ProfilesView.swift */; };
+		FB0000000000000000000017 /* CornersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000017 /* CornersView.swift */; };
+		FB0000000000000000000018 /* CutsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000018 /* CutsView.swift */; };
+		FB0000000000000000000019 /* ReportsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000019 /* ReportsView.swift */; };
+		FB0000000000000000000020 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA0000000000000000000020 /* SettingsView.swift */; };
 		3A3826352FE6D2AB00AB274E /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3826342FE6D2AB00AB274E /* Assets.xcassets */; };
 		3A3826382FE6D2AB00AB274E /* Preview Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 3A3826372FE6D2AB00AB274E /* Preview Assets.xcassets */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		FA0000000000000000000000 /* TrimBuildApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrimBuildApp.swift; sourceTree = "<group>"; };
+		FA0000000000000000000001 /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		FA0000000000000000000003 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		FA0000000000000000000004 /* TrimEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrimEngine.swift; sourceTree = "<group>"; };
+		FA0000000000000000000005 /* AppDataStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDataStore.swift; sourceTree = "<group>"; };
+		FA0000000000000000000006 /* NotificationManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationManager.swift; sourceTree = "<group>"; };
+		FA0000000000000000000007 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		FA0000000000000000000008 /* Shapes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Shapes.swift; sourceTree = "<group>"; };
+		FA0000000000000000000009 /* ImagePicker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePicker.swift; sourceTree = "<group>"; };
+		FA0000000000000000000010 /* SignaturePad.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignaturePad.swift; sourceTree = "<group>"; };
+		FA0000000000000000000011 /* PDFExporter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PDFExporter.swift; sourceTree = "<group>"; };
+		FA0000000000000000000012 /* LaunchView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000013 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000014 /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000015 /* RoomsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RoomsView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000016 /* ProfilesView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilesView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000017 /* CornersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CornersView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000018 /* CutsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CutsView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000019 /* ReportsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReportsView.swift; sourceTree = "<group>"; };
+		FA0000000000000000000020 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
 		3A38262D2FE6D2AA00AB274E /* TrimBuild.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TrimBuild.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		3A3826302FE6D2AA00AB274E /* TrimBuildApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TrimBuildApp.swift; sourceTree = "<group>"; };
-		3A3826322FE6D2AA00AB274E /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		3A3826342FE6D2AB00AB274E /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		3A3826372FE6D2AB00AB274E /* Preview Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Preview Assets.xcassets"; sourceTree = "<group>"; };
+		3A38263E2FE6D2B400AB274E /* TrimBuild.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TrimBuild.entitlements; sourceTree = "<group>"; };
+		3A38263F2FE6D2B600AB274E /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -51,8 +91,29 @@
 		3A38262F2FE6D2AA00AB274E /* TrimBuild */ = {
 			isa = PBXGroup;
 			children = (
-				3A3826302FE6D2AA00AB274E /* TrimBuildApp.swift */,
-				3A3826322FE6D2AA00AB274E /* ContentView.swift */,
+				FA0000000000000000000000 /* TrimBuildApp.swift */,
+				FA0000000000000000000001 /* RootView.swift */,
+				FA0000000000000000000002 /* Theme.swift */,
+				FA0000000000000000000003 /* Models.swift */,
+				FA0000000000000000000004 /* TrimEngine.swift */,
+				FA0000000000000000000005 /* AppDataStore.swift */,
+				FA0000000000000000000006 /* NotificationManager.swift */,
+				FA0000000000000000000007 /* Components.swift */,
+				FA0000000000000000000008 /* Shapes.swift */,
+				FA0000000000000000000009 /* ImagePicker.swift */,
+				FA0000000000000000000010 /* SignaturePad.swift */,
+				FA0000000000000000000011 /* PDFExporter.swift */,
+				FA0000000000000000000012 /* LaunchView.swift */,
+				FA0000000000000000000013 /* OnboardingView.swift */,
+				FA0000000000000000000014 /* MainTabView.swift */,
+				FA0000000000000000000015 /* RoomsView.swift */,
+				FA0000000000000000000016 /* ProfilesView.swift */,
+				FA0000000000000000000017 /* CornersView.swift */,
+				FA0000000000000000000018 /* CutsView.swift */,
+				FA0000000000000000000019 /* ReportsView.swift */,
+				FA0000000000000000000020 /* SettingsView.swift */,
+				3A38263F2FE6D2B600AB274E /* Info.plist */,
+				3A38263E2FE6D2B400AB274E /* TrimBuild.entitlements */,
 				3A3826342FE6D2AB00AB274E /* Assets.xcassets */,
 				3A3826362FE6D2AB00AB274E /* Preview Content */,
 			);
@@ -137,8 +198,27 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3A3826332FE6D2AA00AB274E /* ContentView.swift in Sources */,
-				3A3826312FE6D2AA00AB274E /* TrimBuildApp.swift in Sources */,
+				FB0000000000000000000000 /* TrimBuildApp.swift in Sources */,
+				FB0000000000000000000001 /* RootView.swift in Sources */,
+				FB0000000000000000000002 /* Theme.swift in Sources */,
+				FB0000000000000000000003 /* Models.swift in Sources */,
+				FB0000000000000000000004 /* TrimEngine.swift in Sources */,
+				FB0000000000000000000005 /* AppDataStore.swift in Sources */,
+				FB0000000000000000000006 /* NotificationManager.swift in Sources */,
+				FB0000000000000000000007 /* Components.swift in Sources */,
+				FB0000000000000000000008 /* Shapes.swift in Sources */,
+				FB0000000000000000000009 /* ImagePicker.swift in Sources */,
+				FB0000000000000000000010 /* SignaturePad.swift in Sources */,
+				FB0000000000000000000011 /* PDFExporter.swift in Sources */,
+				FB0000000000000000000012 /* LaunchView.swift in Sources */,
+				FB0000000000000000000013 /* OnboardingView.swift in Sources */,
+				FB0000000000000000000014 /* MainTabView.swift in Sources */,
+				FB0000000000000000000015 /* RoomsView.swift in Sources */,
+				FB0000000000000000000016 /* ProfilesView.swift in Sources */,
+				FB0000000000000000000017 /* CornersView.swift in Sources */,
+				FB0000000000000000000018 /* CutsView.swift in Sources */,
+				FB0000000000000000000019 /* ReportsView.swift in Sources */,
+				FB0000000000000000000020 /* SettingsView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -195,7 +275,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
 				MTL_FAST_MATH = YES;
 				ONLY_ACTIVE_ARCH = YES;
@@ -249,7 +329,7 @@
 				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
 				GCC_WARN_UNUSED_FUNCTION = YES;
 				GCC_WARN_UNUSED_VARIABLE = YES;
-				IPHONEOS_DEPLOYMENT_TARGET = 15.5;
+				IPHONEOS_DEPLOYMENT_TARGET = 14.0;
 				MTL_ENABLE_DEBUG_INFO = NO;
 				MTL_FAST_MATH = YES;
 				SDKROOT = iphoneos;
@@ -265,10 +345,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGNING_ALLOWED = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"TrimBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TrimBuild/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -293,10 +376,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGNING_REQUIRED = NO;
+				CODE_SIGNING_ALLOWED = NO;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"TrimBuild/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TrimBuild/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
